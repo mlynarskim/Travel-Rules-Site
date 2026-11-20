@@ -58,6 +58,23 @@ const TAG_LABELS = {
 };
 
 const RELATED = {
+  "campervan-privacy-personal-space-couple": {
+    pl: [
+      ["Vanlife solo czy w parze", "/blog/p/vanlife_solo_vs_para_szczera_analiza.pl.html"],
+      ["Organizacja przestrzeni w vanie", "/blog/p/organizacja_przestrzeni_w_vanie_porady.pl.html"],
+      ["Jak odpocząć od życia w drodze", "/blog/p/wypalenie-vanlife-zmeczenie-podroza-reset.pl.html"]
+    ],
+    en: [
+      ["Vanlife solo or as a couple", "/blog/p/vanlife_solo_vs_para_szczera_analiza.en.html"],
+      ["Organising space in a van", "/blog/p/organizacja_przestrzeni_w_vanie_porady.en.html"],
+      ["How to recover from vanlife burnout", "/blog/p/vanlife-burnout-travel-fatigue-reset-routine.en.html"]
+    ],
+    es: [
+      ["Vanlife solo o en pareja", "/blog/p/vanlife_solo_vs_para_szczera_analiza.es.html"],
+      ["Organizar el espacio en la furgoneta", "/blog/p/organizacja_przestrzeni_w_vanie_porady.es.html"],
+      ["Cómo recuperarse del agotamiento vanlife", "/blog/p/agotamiento-vanlife-fatiga-viaje-recuperarse.es.html"]
+    ]
+  },
   "campervan-daily-routine-morning-evening-reset": {
     pl: [
       ["Jak mieszkać w vanie na pełen etat", "/blog/p/how-to-live-in-a-van-full-time-2026.pl.html"],
