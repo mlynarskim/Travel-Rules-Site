@@ -89,6 +89,23 @@ function tagLabel(tagSlug, lang) {
 // Hand-picked related links for flagship posts (labels + hrefs verified by author).
 // Everywhere else related posts are picked automatically by shared tags.
 const RELATED = {
+  "rainy-day-campervan-activities": {
+    pl: [
+      ["Podróż vanem z dzieckiem", "/blog/p/van-life-z-dzieckiem-kompletny-przewodnik.pl.html"],
+      ["Codzienna rutyna w vanie", "/blog/p/codzienna-rutyna-w-vanie-poranek-wieczor-reset.pl.html"],
+      ["Kondensacja i wilgoć w kamperze", "/blog/p/wilgoc-kondensacja-plesn-w-kamperze.pl.html"]
+    ],
+    en: [
+      ["Van life with kids", "/blog/p/van-life-z-dzieckiem-kompletny-przewodnik.en.html"],
+      ["A campervan daily routine", "/blog/p/campervan-daily-routine-morning-evening-reset.en.html"],
+      ["Campervan condensation", "/blog/p/campervan-condensation-mould-prevention.en.html"]
+    ],
+    es: [
+      ["Viajar en furgoneta con niños", "/blog/p/van-life-z-dzieckiem-kompletny-przewodnik.es.html"],
+      ["Rutina diaria en la furgoneta", "/blog/p/rutina-diaria-furgoneta-manana-noche-orden.es.html"],
+      ["Condensación en autocaravana", "/blog/p/condensacion-humedad-moho-autocaravana.es.html"]
+    ]
+  },
   "campervan-privacy-personal-space-couple": {
     pl: [
       ["Vanlife solo czy w parze", "/blog/p/vanlife_solo_vs_para_szczera_analiza.pl.html"],
