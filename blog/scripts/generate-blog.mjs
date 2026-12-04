@@ -89,6 +89,23 @@ function tagLabel(tagSlug, lang) {
 // Hand-picked related links for flagship posts (labels + hrefs verified by author).
 // Everywhere else related posts are picked automatically by shared tags.
 const RELATED = {
+  "sleep-comfortably-in-a-campervan": {
+    pl: [
+      ["Jak wybrać bezpieczny nocleg kamperem", "/blog/p/bezpieczny-nocleg-kamperem-jak-wybrac-miejsce.pl.html"],
+      ["Wilgoć i kondensacja w kamperze", "/blog/p/wilgoc-kondensacja-plesn-w-kamperze.pl.html"],
+      ["Własna przestrzeń w vanie we dwoje", "/blog/p/prywatnosc-w-vanie-przestrzen-dla-pary.pl.html"]
+    ],
+    en: [
+      ["How to choose a safe overnight stop", "/blog/p/safe-overnight-motorhome-parking-guide.en.html"],
+      ["Campervan condensation and damp", "/blog/p/campervan-condensation-mould-prevention.en.html"],
+      ["Personal space for couples in a campervan", "/blog/p/campervan-privacy-personal-space-couple.en.html"]
+    ],
+    es: [
+      ["Cómo elegir un lugar seguro para pernoctar", "/blog/p/como-elegir-lugar-seguro-dormir-autocaravana.es.html"],
+      ["Condensación y humedad en la autocaravana", "/blog/p/condensacion-humedad-moho-autocaravana.es.html"],
+      ["Espacio personal en la camper en pareja", "/blog/p/privacidad-furgoneta-espacio-personal-pareja.es.html"]
+    ]
+  },
   "rainy-day-campervan-activities": {
     pl: [
       ["Podróż vanem z dzieckiem", "/blog/p/van-life-z-dzieckiem-kompletny-przewodnik.pl.html"],
