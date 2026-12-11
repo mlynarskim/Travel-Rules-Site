@@ -45,6 +45,7 @@ const UI = {
 };
 
 const TAG_LABELS = {
+  zima: { pl: "Zima", en: "Winter", es: "Invierno" },
   vanlife: { pl: "Vanlife", en: "Van life", es: "Van life" },
   poradnik: { pl: "Poradnik", en: "Guide", es: "Guía" },
   organizacja: { pl: "Organizacja", en: "Organization", es: "Organización" },
@@ -58,6 +59,23 @@ const TAG_LABELS = {
 };
 
 const RELATED = {
+  "christmas-in-a-campervan": {
+    pl: [
+      ["Gotowanie na jednym palniku", "/blog/p/kuchnia_na_jednym_palniku_5_przepisow.pl.html"],
+      ["Co robić podczas deszczu w kamperze", "/blog/p/co-robic-w-kamperze-gdy-pada.pl.html"],
+      ["Jak wygodnie spać w kamperze", "/blog/p/jak-wygodnie-spac-w-kamperze.pl.html"]
+    ],
+    en: [
+      ["One burner cooking ideas", "/blog/p/kuchnia_na_jednym_palniku_5_przepisow.en.html"],
+      ["Rainy day campervan activities", "/blog/p/rainy-day-campervan-activities.en.html"],
+      ["How to sleep comfortably in a campervan", "/blog/p/sleep-comfortably-in-a-campervan.en.html"]
+    ],
+    es: [
+      ["Recetas para cocinar con un solo fuego", "/blog/p/kuchnia_na_jednym_palniku_5_przepisow.es.html"],
+      ["Qué hacer si llueve en camper", "/blog/p/que-hacer-si-llueve-viaje-en-camper.es.html"],
+      ["Cómo dormir cómodo en camper", "/blog/p/como-dormir-comodo-en-furgoneta-camper.es.html"]
+    ]
+  },
   "sleep-comfortably-in-a-campervan": {
     pl: [
       ["Jak wybrać bezpieczny nocleg kamperem", "/blog/p/bezpieczny-nocleg-kamperem-jak-wybrac-miejsce.pl.html"],
