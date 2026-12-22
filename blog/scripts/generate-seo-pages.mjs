@@ -59,6 +59,23 @@ const TAG_LABELS = {
 };
 
 const RELATED = {
+  "meet-people-while-travelling-solo-by-campervan": {
+    pl: [
+      ["Vanlife solo czy we dwoje?", "/blog/p/vanlife_solo_vs_para_szczera_analiza.pl.html"],
+      ["Jak odpocząć od życia w drodze", "/blog/p/wypalenie-vanlife-zmeczenie-podroza-reset.pl.html"],
+      ["Codzienna rutyna w vanie", "/blog/p/codzienna-rutyna-w-vanie-poranek-wieczor-reset.pl.html"]
+    ],
+    en: [
+      ["Solo or couple vanlife?", "/blog/p/vanlife_solo_vs_para_szczera_analiza.en.html"],
+      ["How to recover from travel fatigue", "/blog/p/vanlife-burnout-travel-fatigue-reset-routine.en.html"],
+      ["A campervan daily routine", "/blog/p/campervan-daily-routine-morning-evening-reset.en.html"]
+    ],
+    es: [
+      ["Vanlife en solitario o en pareja", "/blog/p/vanlife_solo_vs_para_szczera_analiza.es.html"],
+      ["Cómo descansar de la ruta", "/blog/p/agotamiento-vanlife-fatiga-viaje-recuperarse.es.html"],
+      ["Rutina diaria en furgoneta", "/blog/p/rutina-diaria-furgoneta-manana-noche-orden.es.html"]
+    ]
+  },
   "christmas-in-a-campervan": {
     pl: [
       ["Gotowanie na jednym palniku", "/blog/p/kuchnia_na_jednym_palniku_5_przepisow.pl.html"],
